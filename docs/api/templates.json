@@ -1,0 +1,226 @@
+[
+  {
+    "face_id": 1,
+    "palette": "display",
+    "description": "Components that SHOW information",
+    "components": [
+      {
+        "type": "ia.display.label",
+        "name": "Label",
+        "desc": "Text display bound to tag value"
+      },
+      {
+        "type": "ia.display.led",
+        "name": "LED Display",
+        "desc": "Numeric LED readout"
+      },
+      {
+        "type": "ia.display.linearscale",
+        "name": "Linear Scale",
+        "desc": "Tick marks with current value"
+      },
+      {
+        "type": "ia.display.sparkline",
+        "name": "Sparkline",
+        "desc": "Inline trend micro-chart"
+      },
+      {
+        "type": "ia.display.cylinder",
+        "name": "Cylinder",
+        "desc": "3D tank level visualization"
+      }
+    ]
+  },
+  {
+    "face_id": 2,
+    "palette": "input",
+    "description": "Components that RECEIVE user action",
+    "components": [
+      {
+        "type": "ia.input.numeric",
+        "name": "Numeric Entry",
+        "desc": "Enter setpoint value"
+      },
+      {
+        "type": "ia.input.toggle-switch",
+        "name": "Toggle Switch",
+        "desc": "Binary on/off control"
+      },
+      {
+        "type": "ia.input.dropdown",
+        "name": "Dropdown Select",
+        "desc": "Select from enumerated list"
+      },
+      {
+        "type": "ia.input.slider",
+        "name": "Slider",
+        "desc": "Drag to set analog value"
+      },
+      {
+        "type": "ia.input.button",
+        "name": "Command Button",
+        "desc": "Click to execute action"
+      }
+    ]
+  },
+  {
+    "face_id": 3,
+    "palette": "chart",
+    "description": "Components that PLOT data over time",
+    "components": [
+      {
+        "type": "ia.chart.timeseries",
+        "name": "Time Series",
+        "desc": "Tag history over time - the king"
+      },
+      {
+        "type": "ia.chart.xy",
+        "name": "XY Plot",
+        "desc": "Scatter/line any X vs Y"
+      },
+      {
+        "type": "ia.chart.bar",
+        "name": "Bar Chart",
+        "desc": "Categorical comparison"
+      },
+      {
+        "type": "ia.chart.status",
+        "name": "Status Chart",
+        "desc": "State timeline on/off/fault"
+      },
+      {
+        "type": "ia.chart.power",
+        "name": "Power Chart",
+        "desc": "Runtime-configurable trend"
+      }
+    ]
+  },
+  {
+    "face_id": 4,
+    "palette": "container",
+    "description": "Components that ARRANGE other components",
+    "components": [
+      {
+        "type": "ia.container.flex",
+        "name": "Flex Container",
+        "desc": "THE universal layout - column or row"
+      },
+      {
+        "type": "ia.container.column",
+        "name": "Column",
+        "desc": "Vertical stack shorthand"
+      },
+      {
+        "type": "ia.container.tab",
+        "name": "Tab Container",
+        "desc": "Tabbed pages for aspects"
+      },
+      {
+        "type": "ia.container.breakpoint",
+        "name": "Breakpoint",
+        "desc": "Responsive breakpoints"
+      },
+      {
+        "type": "ia.container.split",
+        "name": "Split Pane",
+        "desc": "Resizable split view"
+      }
+    ]
+  },
+  {
+    "face_id": 5,
+    "palette": "navigation",
+    "description": "Components that MOVE between views",
+    "components": [
+      {
+        "type": "ia.navigation.menu",
+        "name": "Menu Tree",
+        "desc": "Hierarchical ISA-95 link list"
+      },
+      {
+        "type": "ia.navigation.breadcrumb",
+        "name": "Breadcrumb",
+        "desc": "You-are-here trail"
+      },
+      {
+        "type": "ia.navigation.tabstrip",
+        "name": "Tab Strip",
+        "desc": "Horizontal page switcher"
+      },
+      {
+        "type": "system.perspective.openPopup",
+        "name": "Popup",
+        "desc": "Modal faceplate view"
+      },
+      {
+        "type": "system.perspective.openDock",
+        "name": "Dock",
+        "desc": "Persistent sidebar panel"
+      }
+    ]
+  },
+  {
+    "face_id": 6,
+    "palette": "embedding",
+    "description": "Views INSIDE views - recursive composition",
+    "components": [
+      {
+        "type": "ia.display.view",
+        "name": "Embedded View",
+        "desc": "THE embedded view component"
+      },
+      {
+        "type": "ia.display.flex-repeater",
+        "name": "Flex Repeater",
+        "desc": "N instances of same view"
+      },
+      {
+        "type": "popup",
+        "name": "Popup View",
+        "desc": "Modal embedded view"
+      },
+      {
+        "type": "docked-view",
+        "name": "Docked View",
+        "desc": "Persistent sidebar/header"
+      },
+      {
+        "type": "ia.display.iframe",
+        "name": "IFrame",
+        "desc": "External webpage embed"
+      }
+    ]
+  },
+  {
+    "face_id": 7,
+    "palette": "symbol",
+    "description": "Pre-built HMI components that ARE process objects",
+    "components": [
+      {
+        "type": "ia.symbol.valve",
+        "name": "Valve",
+        "desc": "Open/close/transit/fault states"
+      },
+      {
+        "type": "ia.symbol.motor",
+        "name": "Motor",
+        "desc": "Run/stop/fault with speed"
+      },
+      {
+        "type": "ia.symbol.pump",
+        "name": "Pump",
+        "desc": "Flow/speed/fault indication"
+      },
+      {
+        "type": "ia.symbol.vessel",
+        "name": "Vessel",
+        "desc": "Tank with level indication"
+      },
+      {
+        "type": "ia.symbol.sensor",
+        "name": "Sensor",
+        "desc": "Instrument with value/alarm"
+      }
+    ]
+  }
+]

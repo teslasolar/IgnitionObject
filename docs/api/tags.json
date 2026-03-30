@@ -1,0 +1,32 @@
+[
+  {
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101",
+    "name": "TK-101",
+    "type": "vessel"
+  },
+  {
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102",
+    "name": "TK-102",
+    "type": "vessel"
+  },
+  {
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101",
+    "name": "PP-101",
+    "type": "pump"
+  },
+  {
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+    "name": "RX-201",
+    "type": "vessel"
+  },
+  {
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201",
+    "name": "AG-201",
+    "type": "motor"
+  },
+  {
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201",
+    "name": "VLV-201",
+    "type": "valve"
+  }
+]

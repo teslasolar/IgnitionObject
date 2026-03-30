@@ -1,0 +1,1682 @@
+[
+  {
+    "equipment": "TK-101",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.label",
+    "name": "Label",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.led",
+    "name": "LED Display",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.linearscale",
+    "name": "Linear Scale",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.sparkline",
+    "name": "Sparkline",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.cylinder",
+    "name": "Cylinder",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.numeric",
+    "name": "Numeric Entry",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.toggle-switch",
+    "name": "Toggle Switch",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.dropdown",
+    "name": "Dropdown Select",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.slider",
+    "name": "Slider",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.button",
+    "name": "Command Button",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.timeseries",
+    "name": "Time Series",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.xy",
+    "name": "XY Plot",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.bar",
+    "name": "Bar Chart",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.status",
+    "name": "Status Chart",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.power",
+    "name": "Power Chart",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.flex",
+    "name": "Flex Container",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.column",
+    "name": "Column",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.tab",
+    "name": "Tab Container",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.breakpoint",
+    "name": "Breakpoint",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.split",
+    "name": "Split Pane",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.menu",
+    "name": "Menu Tree",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.breadcrumb",
+    "name": "Breadcrumb",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.tabstrip",
+    "name": "Tab Strip",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "system.perspective.openPopup",
+    "name": "Popup",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "system.perspective.openDock",
+    "name": "Dock",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.view",
+    "name": "Embedded View",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.flex-repeater",
+    "name": "Flex Repeater",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "popup",
+    "name": "Popup View",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "docked-view",
+    "name": "Docked View",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.iframe",
+    "name": "IFrame",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.valve",
+    "name": "Valve",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.motor",
+    "name": "Motor",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.pump",
+    "name": "Pump",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.vessel",
+    "name": "Vessel",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-101",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.sensor",
+    "name": "Sensor",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-101"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.label",
+    "name": "Label",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.led",
+    "name": "LED Display",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.linearscale",
+    "name": "Linear Scale",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.sparkline",
+    "name": "Sparkline",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.cylinder",
+    "name": "Cylinder",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.numeric",
+    "name": "Numeric Entry",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.toggle-switch",
+    "name": "Toggle Switch",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.dropdown",
+    "name": "Dropdown Select",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.slider",
+    "name": "Slider",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.button",
+    "name": "Command Button",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.timeseries",
+    "name": "Time Series",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.xy",
+    "name": "XY Plot",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.bar",
+    "name": "Bar Chart",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.status",
+    "name": "Status Chart",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.power",
+    "name": "Power Chart",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.flex",
+    "name": "Flex Container",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.column",
+    "name": "Column",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.tab",
+    "name": "Tab Container",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.breakpoint",
+    "name": "Breakpoint",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.split",
+    "name": "Split Pane",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.menu",
+    "name": "Menu Tree",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.breadcrumb",
+    "name": "Breadcrumb",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.tabstrip",
+    "name": "Tab Strip",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "system.perspective.openPopup",
+    "name": "Popup",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "system.perspective.openDock",
+    "name": "Dock",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.view",
+    "name": "Embedded View",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.flex-repeater",
+    "name": "Flex Repeater",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "popup",
+    "name": "Popup View",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "docked-view",
+    "name": "Docked View",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.iframe",
+    "name": "IFrame",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.valve",
+    "name": "Valve",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.motor",
+    "name": "Motor",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.pump",
+    "name": "Pump",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.vessel",
+    "name": "Vessel",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "TK-102",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.sensor",
+    "name": "Sensor",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/TK-102"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.label",
+    "name": "Label",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.led",
+    "name": "LED Display",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.linearscale",
+    "name": "Linear Scale",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.sparkline",
+    "name": "Sparkline",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.cylinder",
+    "name": "Cylinder",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.numeric",
+    "name": "Numeric Entry",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.toggle-switch",
+    "name": "Toggle Switch",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.dropdown",
+    "name": "Dropdown Select",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.slider",
+    "name": "Slider",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.button",
+    "name": "Command Button",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.timeseries",
+    "name": "Time Series",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.xy",
+    "name": "XY Plot",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.bar",
+    "name": "Bar Chart",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.status",
+    "name": "Status Chart",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.power",
+    "name": "Power Chart",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.flex",
+    "name": "Flex Container",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.column",
+    "name": "Column",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.tab",
+    "name": "Tab Container",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.breakpoint",
+    "name": "Breakpoint",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.split",
+    "name": "Split Pane",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.menu",
+    "name": "Menu Tree",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.breadcrumb",
+    "name": "Breadcrumb",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.tabstrip",
+    "name": "Tab Strip",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "system.perspective.openPopup",
+    "name": "Popup",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "system.perspective.openDock",
+    "name": "Dock",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.view",
+    "name": "Embedded View",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.flex-repeater",
+    "name": "Flex Repeater",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "popup",
+    "name": "Popup View",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "docked-view",
+    "name": "Docked View",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.iframe",
+    "name": "IFrame",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.valve",
+    "name": "Valve",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.motor",
+    "name": "Motor",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.pump",
+    "name": "Pump",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.vessel",
+    "name": "Vessel",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "PP-101",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.sensor",
+    "name": "Sensor",
+    "tag_path": "[default]OilGas/Refinery1/North/TankFarm/PP-101"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.label",
+    "name": "Label",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.led",
+    "name": "LED Display",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.linearscale",
+    "name": "Linear Scale",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.sparkline",
+    "name": "Sparkline",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.cylinder",
+    "name": "Cylinder",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.numeric",
+    "name": "Numeric Entry",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.toggle-switch",
+    "name": "Toggle Switch",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.dropdown",
+    "name": "Dropdown Select",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.slider",
+    "name": "Slider",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.button",
+    "name": "Command Button",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.timeseries",
+    "name": "Time Series",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.xy",
+    "name": "XY Plot",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.bar",
+    "name": "Bar Chart",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.status",
+    "name": "Status Chart",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.power",
+    "name": "Power Chart",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.flex",
+    "name": "Flex Container",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.column",
+    "name": "Column",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.tab",
+    "name": "Tab Container",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.breakpoint",
+    "name": "Breakpoint",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.split",
+    "name": "Split Pane",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.menu",
+    "name": "Menu Tree",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.breadcrumb",
+    "name": "Breadcrumb",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.tabstrip",
+    "name": "Tab Strip",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "system.perspective.openPopup",
+    "name": "Popup",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "system.perspective.openDock",
+    "name": "Dock",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.view",
+    "name": "Embedded View",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.flex-repeater",
+    "name": "Flex Repeater",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "popup",
+    "name": "Popup View",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "docked-view",
+    "name": "Docked View",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.iframe",
+    "name": "IFrame",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.valve",
+    "name": "Valve",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.motor",
+    "name": "Motor",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.pump",
+    "name": "Pump",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.vessel",
+    "name": "Vessel",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "RX-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.sensor",
+    "name": "Sensor",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.label",
+    "name": "Label",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.led",
+    "name": "LED Display",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.linearscale",
+    "name": "Linear Scale",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.sparkline",
+    "name": "Sparkline",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.cylinder",
+    "name": "Cylinder",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.numeric",
+    "name": "Numeric Entry",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.toggle-switch",
+    "name": "Toggle Switch",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.dropdown",
+    "name": "Dropdown Select",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.slider",
+    "name": "Slider",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.button",
+    "name": "Command Button",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.timeseries",
+    "name": "Time Series",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.xy",
+    "name": "XY Plot",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.bar",
+    "name": "Bar Chart",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.status",
+    "name": "Status Chart",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.power",
+    "name": "Power Chart",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.flex",
+    "name": "Flex Container",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.column",
+    "name": "Column",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.tab",
+    "name": "Tab Container",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.breakpoint",
+    "name": "Breakpoint",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.split",
+    "name": "Split Pane",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.menu",
+    "name": "Menu Tree",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.breadcrumb",
+    "name": "Breadcrumb",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.tabstrip",
+    "name": "Tab Strip",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "system.perspective.openPopup",
+    "name": "Popup",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "system.perspective.openDock",
+    "name": "Dock",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.view",
+    "name": "Embedded View",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.flex-repeater",
+    "name": "Flex Repeater",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "popup",
+    "name": "Popup View",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "docked-view",
+    "name": "Docked View",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.iframe",
+    "name": "IFrame",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.valve",
+    "name": "Valve",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.motor",
+    "name": "Motor",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.pump",
+    "name": "Pump",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.vessel",
+    "name": "Vessel",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "AG-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.sensor",
+    "name": "Sensor",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/AG-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.label",
+    "name": "Label",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.led",
+    "name": "LED Display",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.linearscale",
+    "name": "Linear Scale",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.sparkline",
+    "name": "Sparkline",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "display",
+    "face_id": 1,
+    "component": "ia.display.cylinder",
+    "name": "Cylinder",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.numeric",
+    "name": "Numeric Entry",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.toggle-switch",
+    "name": "Toggle Switch",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.dropdown",
+    "name": "Dropdown Select",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.slider",
+    "name": "Slider",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "input",
+    "face_id": 2,
+    "component": "ia.input.button",
+    "name": "Command Button",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.timeseries",
+    "name": "Time Series",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.xy",
+    "name": "XY Plot",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.bar",
+    "name": "Bar Chart",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.status",
+    "name": "Status Chart",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "chart",
+    "face_id": 3,
+    "component": "ia.chart.power",
+    "name": "Power Chart",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.flex",
+    "name": "Flex Container",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.column",
+    "name": "Column",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.tab",
+    "name": "Tab Container",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.breakpoint",
+    "name": "Breakpoint",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "container",
+    "face_id": 4,
+    "component": "ia.container.split",
+    "name": "Split Pane",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.menu",
+    "name": "Menu Tree",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.breadcrumb",
+    "name": "Breadcrumb",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "ia.navigation.tabstrip",
+    "name": "Tab Strip",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "system.perspective.openPopup",
+    "name": "Popup",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "navigation",
+    "face_id": 5,
+    "component": "system.perspective.openDock",
+    "name": "Dock",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.view",
+    "name": "Embedded View",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.flex-repeater",
+    "name": "Flex Repeater",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "popup",
+    "name": "Popup View",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "docked-view",
+    "name": "Docked View",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "embedding",
+    "face_id": 6,
+    "component": "ia.display.iframe",
+    "name": "IFrame",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.valve",
+    "name": "Valve",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.motor",
+    "name": "Motor",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.pump",
+    "name": "Pump",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.vessel",
+    "name": "Vessel",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  },
+  {
+    "equipment": "VLV-201",
+    "face": "symbol",
+    "face_id": 7,
+    "component": "ia.symbol.sensor",
+    "name": "Sensor",
+    "tag_path": "[default]OilGas/Refinery1/South/Reactor/VLV-201"
+  }
+]

@@ -1,0 +1,372 @@
+{
+  "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+  "name": "RX-201",
+  "type": "vessel",
+  "faces": {
+    "1": {
+      "face_id": 1,
+      "palette": "display",
+      "description": "Components that SHOW information",
+      "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+      "visible": true,
+      "components": [
+        {
+          "type": "ia.display.label",
+          "name": "Label",
+          "desc": "Text display bound to tag value",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "isa101_color": "#808080",
+          "read_only": true
+        },
+        {
+          "type": "ia.display.led",
+          "name": "LED Display",
+          "desc": "Numeric LED readout",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "isa101_color": "#808080",
+          "read_only": true
+        },
+        {
+          "type": "ia.display.linearscale",
+          "name": "Linear Scale",
+          "desc": "Tick marks with current value",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "isa101_color": "#808080",
+          "read_only": true
+        },
+        {
+          "type": "ia.display.sparkline",
+          "name": "Sparkline",
+          "desc": "Inline trend micro-chart",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "isa101_color": "#808080",
+          "read_only": true
+        },
+        {
+          "type": "ia.display.cylinder",
+          "name": "Cylinder",
+          "desc": "3D tank level visualization",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "isa101_color": "#808080",
+          "read_only": true
+        }
+      ],
+      "alarm_priority": 0
+    },
+    "2": {
+      "face_id": 2,
+      "palette": "input",
+      "description": "Components that RECEIVE user action",
+      "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+      "visible": true,
+      "components": [
+        {
+          "type": "ia.input.numeric",
+          "name": "Numeric Entry",
+          "desc": "Enter setpoint value",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "write_requires_confirm": true,
+          "interlock_check": true
+        },
+        {
+          "type": "ia.input.toggle-switch",
+          "name": "Toggle Switch",
+          "desc": "Binary on/off control",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "write_requires_confirm": true,
+          "interlock_check": true
+        },
+        {
+          "type": "ia.input.dropdown",
+          "name": "Dropdown Select",
+          "desc": "Select from enumerated list",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "write_requires_confirm": false,
+          "interlock_check": false
+        },
+        {
+          "type": "ia.input.slider",
+          "name": "Slider",
+          "desc": "Drag to set analog value",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "write_requires_confirm": true,
+          "interlock_check": true
+        },
+        {
+          "type": "ia.input.button",
+          "name": "Command Button",
+          "desc": "Click to execute action",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "write_requires_confirm": true,
+          "interlock_check": true
+        }
+      ],
+      "alarm_priority": 0
+    },
+    "3": {
+      "face_id": 3,
+      "palette": "chart",
+      "description": "Components that PLOT data over time",
+      "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+      "visible": true,
+      "components": [
+        {
+          "type": "ia.chart.timeseries",
+          "name": "Time Series",
+          "desc": "Tag history over time - the king",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "aggregate": "Average",
+          "sample_size": 500
+        },
+        {
+          "type": "ia.chart.xy",
+          "name": "XY Plot",
+          "desc": "Scatter/line any X vs Y",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "aggregate": "None",
+          "sample_size": 200
+        },
+        {
+          "type": "ia.chart.bar",
+          "name": "Bar Chart",
+          "desc": "Categorical comparison",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "aggregate": "Sum",
+          "sample_size": 50
+        },
+        {
+          "type": "ia.chart.status",
+          "name": "Status Chart",
+          "desc": "State timeline on/off/fault",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "aggregate": "None",
+          "sample_size": 1000
+        },
+        {
+          "type": "ia.chart.power",
+          "name": "Power Chart",
+          "desc": "Runtime-configurable trend",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "aggregate": "MinMax",
+          "sample_size": 500
+        }
+      ],
+      "alarm_priority": 0
+    },
+    "4": {
+      "face_id": 4,
+      "palette": "container",
+      "description": "Components that ARRANGE other components",
+      "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+      "visible": true,
+      "components": [
+        {
+          "type": "ia.container.flex",
+          "name": "Flex Container",
+          "desc": "THE universal layout - column or row",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "direction": "column",
+          "wrap": false
+        },
+        {
+          "type": "ia.container.column",
+          "name": "Column",
+          "desc": "Vertical stack shorthand",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "direction": "column",
+          "wrap": false
+        },
+        {
+          "type": "ia.container.tab",
+          "name": "Tab Container",
+          "desc": "Tabbed pages for aspects",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "direction": "horizontal",
+          "wrap": false
+        },
+        {
+          "type": "ia.container.breakpoint",
+          "name": "Breakpoint",
+          "desc": "Responsive breakpoints",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "direction": "responsive",
+          "wrap": true
+        },
+        {
+          "type": "ia.container.split",
+          "name": "Split Pane",
+          "desc": "Resizable split view",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "direction": "horizontal",
+          "wrap": false
+        }
+      ],
+      "alarm_priority": 0
+    },
+    "5": {
+      "face_id": 5,
+      "palette": "navigation",
+      "description": "Components that MOVE between views",
+      "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+      "visible": true,
+      "components": [
+        {
+          "type": "ia.navigation.menu",
+          "name": "Menu Tree",
+          "desc": "Hierarchical ISA-95 link list",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "nav_level": "L0_Site"
+        },
+        {
+          "type": "ia.navigation.breadcrumb",
+          "name": "Breadcrumb",
+          "desc": "You-are-here trail",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "nav_level": "L1_Area"
+        },
+        {
+          "type": "ia.navigation.tabstrip",
+          "name": "Tab Strip",
+          "desc": "Horizontal page switcher",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "nav_level": "L2_Unit"
+        },
+        {
+          "type": "system.perspective.openPopup",
+          "name": "Popup",
+          "desc": "Modal faceplate view",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "nav_level": "L3_Equipment"
+        },
+        {
+          "type": "system.perspective.openDock",
+          "name": "Dock",
+          "desc": "Persistent sidebar panel",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "nav_level": "L0_Site"
+        }
+      ],
+      "alarm_priority": 0
+    },
+    "6": {
+      "face_id": 6,
+      "palette": "embedding",
+      "description": "Views INSIDE views - recursive composition",
+      "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+      "visible": true,
+      "components": [
+        {
+          "type": "ia.display.view",
+          "name": "Embedded View",
+          "desc": "THE embedded view component",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "view_path": "",
+          "view_params": {
+            "tagPath": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+          }
+        },
+        {
+          "type": "ia.display.flex-repeater",
+          "name": "Flex Repeater",
+          "desc": "N instances of same view",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "view_path": "",
+          "view_params": {
+            "tagPath": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+          }
+        },
+        {
+          "type": "popup",
+          "name": "Popup View",
+          "desc": "Modal embedded view",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "view_path": "",
+          "view_params": {
+            "tagPath": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+          }
+        },
+        {
+          "type": "docked-view",
+          "name": "Docked View",
+          "desc": "Persistent sidebar/header",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "view_path": "",
+          "view_params": {
+            "tagPath": "[default]OilGas/Refinery1/South/Reactor/RX-201"
+          }
+        },
+        {
+          "type": "ia.display.iframe",
+          "name": "IFrame",
+          "desc": "External webpage embed",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "view_path": "",
+          "view_params": {}
+        }
+      ],
+      "alarm_priority": 0
+    },
+    "7": {
+      "face_id": 7,
+      "palette": "symbol",
+      "description": "Pre-built HMI components that ARE process objects",
+      "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+      "visible": true,
+      "components": [
+        {
+          "type": "ia.symbol.valve",
+          "name": "Valve",
+          "desc": "Open/close/transit/fault states",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "states": {
+            "open": "[default]OilGas/Refinery1/South/Reactor/RX-201/Open_FB",
+            "closed": "[default]OilGas/Refinery1/South/Reactor/RX-201/Close_FB",
+            "fault": "[default]OilGas/Refinery1/South/Reactor/RX-201/Fault"
+          }
+        },
+        {
+          "type": "ia.symbol.motor",
+          "name": "Motor",
+          "desc": "Run/stop/fault with speed",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "states": {
+            "running": "[default]OilGas/Refinery1/South/Reactor/RX-201/Run_FB",
+            "stopped": "[default]OilGas/Refinery1/South/Reactor/RX-201/Stop_FB",
+            "fault": "[default]OilGas/Refinery1/South/Reactor/RX-201/Fault"
+          }
+        },
+        {
+          "type": "ia.symbol.pump",
+          "name": "Pump",
+          "desc": "Flow/speed/fault indication",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "states": {
+            "running": "[default]OilGas/Refinery1/South/Reactor/RX-201/Run_FB",
+            "fault": "[default]OilGas/Refinery1/South/Reactor/RX-201/Fault"
+          }
+        },
+        {
+          "type": "ia.symbol.vessel",
+          "name": "Vessel",
+          "desc": "Tank with level indication",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "states": {
+            "level": "[default]OilGas/Refinery1/South/Reactor/RX-201/Level",
+            "high": "[default]OilGas/Refinery1/South/Reactor/RX-201/Level_HH"
+          }
+        },
+        {
+          "type": "ia.symbol.sensor",
+          "name": "Sensor",
+          "desc": "Instrument with value/alarm",
+          "tag_path": "[default]OilGas/Refinery1/South/Reactor/RX-201",
+          "states": {
+            "value": "[default]OilGas/Refinery1/South/Reactor/RX-201/PV",
+            "alarm": "[default]OilGas/Refinery1/South/Reactor/RX-201/Alarm"
+          }
+        }
+      ],
+      "alarm_priority": 0
+    }
+  }
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perspective Views - Heptahedron</title>
+<link rel="stylesheet" href="../../docs/style.css">
+<style>
+.view-index { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1rem; margin:1rem 0; }
+.view-link { display:block; background:var(--surface); padding:1rem; border-radius:8px;
+  color:var(--text); text-decoration:none; border-left:4px solid var(--transition); }
+.view-link:hover { background:var(--card); }
+.view-link code { color:var(--warning); font-size:0.85rem; display:block; margin-top:0.25rem; }
+.vt-card { background:var(--surface); padding:1rem; border-radius:8px; border-left:4px solid var(--face5); }
+.vt-card h3 { font-size:1rem; margin-bottom:0.5rem; }
+.vt-card .faces { color:var(--text-dim); font-size:0.85rem; }
+</style>
+</head>
+<body>
+<header>
+<h1>&#11043; Perspective Views</h1>
+<p>Each view type is a rotation of the heptahedron</p>
+</header>
+<nav class="hept-nav">
+<a href="../../docs/index.html">Overview</a>
+<a href="site_overview/index.html">Site Overview</a>
+<a href="area_view/index.html">Area View</a>
+<a href="unit_detail/index.html">Unit Detail</a>
+<a href="equipment_faceplate/index.html">Equipment Faceplate</a>
+<a href="alarm_summary/index.html">Alarm Summary</a>
+<a href="dashboard/index.html">Dashboard</a>
+<a href="mobile/index.html">Mobile</a>
+</nav>
+<main>
+<h2>View Types (Rotation Angles)</h2>
+<div class="view-index">
+<div class="vt-card"><h3>Site Overview</h3><div class="faces">Faces: 1-Display, 4-Container, 5-Navigation, 6-Embedding</div></div>
+<div class="vt-card"><h3>Area View</h3><div class="faces">Faces: 1-Display, 3-Chart, 4-Container, 5-Nav, 6-Embed, 7-Symbol</div></div>
+<div class="vt-card"><h3>Unit Detail</h3><div class="faces">Faces: 1-Display, 2-Input, 3-Chart, 6-Embedding</div></div>
+<div class="vt-card"><h3>Equipment Faceplate</h3><div class="faces">Faces: 1-Display, 2-Input, 7-Symbol</div></div>
+<div class="vt-card"><h3>Alarm Summary</h3><div class="faces">Faces: 1-Display, 3-Chart, 4-Container</div></div>
+<div class="vt-card"><h3>Dashboard</h3><div class="faces">Faces: 1-Display, 3-Chart, 4-Container, 6-Embedding</div></div>
+<div class="vt-card"><h3>Mobile</h3><div class="faces">Faces: 1-Display, 2-Input, 4-Container, 5-Navigation</div></div>
+</div>
+<h2>API Endpoints</h2>
+<p>Fetch component data, tag lists, and templates from the JSON API:</p>
+<pre><code>GET /api/tags.json          # all equipment tag paths
+GET /api/components.json    # flat component list
+GET /api/templates.json     # UDT face templates
+GET /api/view_types.json    # rotation angle definitions
+GET /api/palette.json       # ISA-101 colors + alarm priorities
+GET /api/equipment/tk-101.json  # single equipment heptahedron</code></pre>
+</main>
+<footer><p>Konomi Standard | Perspective Heptahedron</p></footer>
+</body>
+</html>

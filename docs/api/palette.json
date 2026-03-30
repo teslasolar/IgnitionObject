@@ -1,0 +1,45 @@
+{
+  "isa101": {
+    "normal": "#808080",
+    "running": "#00AA00",
+    "stopped": "#404040",
+    "warning": "#FFCC00",
+    "alarm": "#CC0000",
+    "fault": "#CC0000",
+    "maintenance": "#0066CC",
+    "disabled": "#808080",
+    "manual": "#FF6600",
+    "transition": "#00CCCC"
+  },
+  "alarms": {
+    "1": {
+      "name": "Emergency",
+      "color": "#CC0000",
+      "response": "<1min"
+    },
+    "2": {
+      "name": "High",
+      "color": "#FF6600",
+      "response": "<10min"
+    },
+    "3": {
+      "name": "Medium",
+      "color": "#FFCC00",
+      "response": "<1hr"
+    },
+    "4": {
+      "name": "Low",
+      "color": "#00CCCC",
+      "response": "Shift"
+    }
+  },
+  "faces": {
+    "1": "Display",
+    "2": "Input",
+    "3": "Chart",
+    "4": "Container",
+    "5": "Navigation",
+    "6": "Embedding",
+    "7": "Symbol"
+  }
+}

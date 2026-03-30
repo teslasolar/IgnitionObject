@@ -90,6 +90,8 @@ def _build_nav(reader, prefix=""):
         name = FACE_NAMES[fid]
         links.append('<a href="%sfaces/%s.html">%d: %s</a>' % (
             prefix, name.lower(), fid, name))
+    links.append('<a href="%sapi/index.html">API</a>' % prefix)
+    links.append('<a href="%sviews/equipment_faceplate/index.html">Views</a>' % prefix)
     return '<nav class="hept-nav">\n%s\n</nav>' % "\n".join(links)
 
 

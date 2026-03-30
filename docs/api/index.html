@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API - Perspective Heptahedron</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+.api-list { list-style:none; }
+.api-list li { padding:0.5rem 0; border-bottom:1px solid rgba(255,255,255,0.05); }
+.api-list code { color:var(--transition); }
+.api-list .desc { color:var(--text-dim); margin-left:1rem; }
+pre { background:var(--surface); padding:1rem; border-radius:8px;
+  overflow-x:auto; font-size:0.85rem; margin:1rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1>&#11043; Heptahedron API</h1>
+<p>Static JSON endpoints served from GitHub Pages</p>
+</header>
+<nav class="hept-nav">
+<a href="../index.html">Overview</a>
+<a href="tags.json">Tags</a>
+<a href="components.json">Components</a>
+<a href="templates.json">Templates</a>
+<a href="view_types.json">View Types</a>
+<a href="palette.json">Palette</a>
+</nav>
+<main>
+<h2>Endpoints</h2>
+<ul class="api-list">
+<li><code>tags.json</code> <span class="desc">All equipment tag paths in ISA-95 hierarchy</span></li>
+<li><code>components.json</code> <span class="desc">Flat list of every component across all faces</span></li>
+<li><code>templates.json</code> <span class="desc">UDT face template definitions (no instances)</span></li>
+<li><code>view_types.json</code> <span class="desc">Rotation angles mapping view type to visible face IDs</span></li>
+<li><code>palette.json</code> <span class="desc">ISA-101 colors, ISA-18.2 alarm priorities, face names</span></li>
+<li><code>equipment/&lt;name&gt;.json</code> <span class="desc">Per-equipment heptahedron with all 7 faces</span></li>
+</ul>
+<h2>Usage</h2>
+<pre><code>// Fetch from GitHub Pages
+const resp = await fetch('/api/tags.json');
+const tags = await resp.json();
+
+// Get single equipment
+const tk = await fetch('/api/equipment/tk-101.json');
+const hept = await tk.json();
+
+// Get visible faces for a view rotation
+const vt = await fetch('/api/view_types.json');
+const types = await vt.json();
+const faceplate_faces = types.equipment_faceplate; // [1, 2, 7]</code></pre>
+</main>
+<footer><p>Konomi Standard | Static JSON API</p></footer>
+</body>
+</html>

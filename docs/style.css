@@ -130,6 +130,35 @@ footer {
 }
 .equip-table code { color: var(--transition); }
 
+.view-index {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.view-link {
+  display: block;
+  background: var(--surface);
+  padding: 1rem;
+  border-radius: 8px;
+  color: var(--text);
+  text-decoration: none;
+  border-left: 4px solid var(--transition);
+}
+.view-link:hover { background: var(--card); }
+.view-link code { color: var(--warning); font-size: 0.85rem; display: block; margin-top: 0.25rem; }
+
+.hept-nav a.active { background: var(--card); color: var(--warning); }
+
+pre {
+  background: var(--surface);
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  margin: 1rem 0;
+}
+
 @media (max-width: 768px) {
   .face-grid { grid-template-columns: 1fr; }
   main { padding: 1rem; }
