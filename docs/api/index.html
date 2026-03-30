@@ -3,54 +3,65 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>API - Perspective Heptahedron</title>
-<link rel="stylesheet" href="../style.css">
+<title>L2: api - Perspective Heptahedron</title>
+<link rel="stylesheet" href="../../docs/style.css">
 <style>
-.api-list { list-style:none; }
-.api-list li { padding:0.5rem 0; border-bottom:1px solid rgba(255,255,255,0.05); }
-.api-list code { color:var(--transition); }
-.api-list .desc { color:var(--text-dim); margin-left:1rem; }
-pre { background:var(--surface); padding:1rem; border-radius:8px;
-  overflow-x:auto; font-size:0.85rem; margin:1rem 0; }
+.level-badge{display:inline-block;padding:0.25rem 0.75rem;border-radius:4px;
+  font-weight:700;font-size:1.1rem;color:#fff;background:#FFCC00}
+.level-meta{color:var(--text-dim);font-size:0.85rem;margin-top:0.25rem}
+.breadcrumb{padding:0.5rem 2rem;background:var(--surface);font-size:0.85rem;
+  border-bottom:1px solid var(--card)}
+.breadcrumb a{color:var(--transition);text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.dir-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:0.75rem;margin:1rem 0}
+.dir-card{display:block;background:var(--surface);padding:0.75rem 1rem;
+  border-radius:8px;border-left:4px solid var(--normal);color:var(--text);
+  text-decoration:none}
+.dir-card:hover{background:var(--card)}
+.dir-level{font-weight:700;font-size:0.8rem;margin-right:0.5rem;opacity:0.7}
+.dir-name{font-weight:600;display:block}
+.dir-desc{color:var(--text-dim);font-size:0.8rem;display:block;margin-top:0.15rem}
+.file-grid{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0}
+.file-item{display:inline-block;padding:0.35rem 0.75rem;border-radius:4px;
+  background:var(--surface);color:var(--text);text-decoration:none;font-size:0.85rem}
+.file-item:hover{background:var(--card)}
+.file-py code{color:#00AA00}.file-json code{color:#FFCC00}
+.file-html code{color:#00CCCC}.file-md code{color:#FF6600}
+.file-other code{color:var(--text-dim)}
+.counts{color:var(--text-dim);font-size:0.85rem;margin:0.5rem 0}
+.empty{color:var(--text-dim);font-style:italic;font-size:0.85rem}
+section{margin-bottom:2rem}
+section h2{font-size:1rem;margin-bottom:0.5rem;border-bottom:1px solid var(--card);
+  padding-bottom:0.25rem}
 </style>
 </head>
 <body>
 <header>
-<h1>&#11043; Heptahedron API</h1>
-<p>Static JSON endpoints served from GitHub Pages</p>
+<h1><span class="level-badge">L2</span> api</h1>
+<p class="level-meta">Control &middot; Supervision &middot; sec-hours</p>
+<p>Static JSON API endpoints</p>
 </header>
-<nav class="hept-nav">
-<a href="../index.html">Overview</a>
-<a href="tags.json">Tags</a>
-<a href="components.json">Components</a>
-<a href="templates.json">Templates</a>
-<a href="view_types.json">View Types</a>
-<a href="palette.json">Palette</a>
-</nav>
+<nav class="breadcrumb"><a href="../../index.html">L4: Root</a> / <a href="../index.html">L3: docs</a> / <a href="#">L2: api</a></nav>
 <main>
-<h2>Endpoints</h2>
-<ul class="api-list">
-<li><code>tags.json</code> <span class="desc">All equipment tag paths in ISA-95 hierarchy</span></li>
-<li><code>components.json</code> <span class="desc">Flat list of every component across all faces</span></li>
-<li><code>templates.json</code> <span class="desc">UDT face template definitions (no instances)</span></li>
-<li><code>view_types.json</code> <span class="desc">Rotation angles mapping view type to visible face IDs</span></li>
-<li><code>palette.json</code> <span class="desc">ISA-101 colors, ISA-18.2 alarm priorities, face names</span></li>
-<li><code>equipment/&lt;name&gt;.json</code> <span class="desc">Per-equipment heptahedron with all 7 faces</span></li>
-</ul>
-<h2>Usage</h2>
-<pre><code>// Fetch from GitHub Pages
-const resp = await fetch('/api/tags.json');
-const tags = await resp.json();
-
-// Get single equipment
-const tk = await fetch('/api/equipment/tk-101.json');
-const hept = await tk.json();
-
-// Get visible faces for a view rotation
-const vt = await fetch('/api/view_types.json');
-const types = await vt.json();
-const faceplate_faces = types.equipment_faceplate; // [1, 2, 7]</code></pre>
+<p class="counts">1 directories &middot; 5 files &middot; depth 2</p>
+<section>
+<h2>Directories</h2>
+<div class="dir-grid">
+<a href="equipment/index.html" class="dir-card" style="border-left-color:#00CCCC"><span class="dir-level">L1</span><span class="dir-name">equipment/</span><span class="dir-desc">Per-equipment heptahedron JSON</span></a>
+</div>
+</section>
+<section>
+<h2>Files</h2>
+<div class="file-grid">
+<a href="components.json" class="file-item file-json"><code>components.json</code></a>
+<a href="palette.json" class="file-item file-json"><code>palette.json</code></a>
+<a href="tags.json" class="file-item file-json"><code>tags.json</code></a>
+<a href="templates.json" class="file-item file-json"><code>templates.json</code></a>
+<a href="view_types.json" class="file-item file-json"><code>view_types.json</code></a>
+</div>
+</section>
 </main>
-<footer><p>Konomi Standard | Static JSON API</p></footer>
+<footer><p>Konomi Standard &middot; ISA-95 Hierarchy &middot; Perspective Heptahedron</p></footer>
 </body>
 </html>

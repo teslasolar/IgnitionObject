@@ -156,6 +156,9 @@ def compile_all(config, base_dir):
     # Rebuild main docs
     from renderer.html_writer import main as build_docs
     build_docs()
+    # Generate ISA-95 leveled index.html for every directory
+    from renderer.index_gen import walk_and_generate
+    walk_and_generate(base_dir)
 
 
 # ── Helpers ──────────────────────────────────────────────
@@ -217,10 +220,11 @@ Usage:
   python hept.py <command> [options]
 
 Commands:
-  all                      Full compile (API + views + pages)
+  all                      Full compile (API + views + pages + indexes)
   api                      Compile JSON API to docs/api/
   views  [view_type]       Compile HTML views to docs/views/
   pages  [view_type]       Compile full pages to pages/views/
+  indexes                  Generate ISA-95 leveled index.html everywhere
   tags                     Print tag list as JSON
   components               Print component list as JSON
   templates                Print UDT templates as JSON
@@ -256,6 +260,10 @@ def main():
     elif cmd == "pages":
         vt = args[1] if len(args) > 1 else "equipment_faceplate"
         compile_pages(config, vt, os.path.join(base, "pages", "views", vt))
+
+    elif cmd == "indexes":
+        from renderer.index_gen import walk_and_generate
+        walk_and_generate(base)
 
     elif cmd == "tags":
         tags = [{"tag_path": t["tag_path"], "name": t["name"],

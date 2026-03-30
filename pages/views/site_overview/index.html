@@ -3,37 +3,66 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Site Overview - Perspective Heptahedron</title>
-<link rel="stylesheet" href="style.css">
+<title>L1: site_overview - Perspective Heptahedron</title>
+<link rel="stylesheet" href="../../../docs/style.css">
+<style>
+.level-badge{display:inline-block;padding:0.25rem 0.75rem;border-radius:4px;
+  font-weight:700;font-size:1.1rem;color:#fff;background:#00CCCC}
+.level-meta{color:var(--text-dim);font-size:0.85rem;margin-top:0.25rem}
+.breadcrumb{padding:0.5rem 2rem;background:var(--surface);font-size:0.85rem;
+  border-bottom:1px solid var(--card)}
+.breadcrumb a{color:var(--transition);text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.dir-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:0.75rem;margin:1rem 0}
+.dir-card{display:block;background:var(--surface);padding:0.75rem 1rem;
+  border-radius:8px;border-left:4px solid var(--normal);color:var(--text);
+  text-decoration:none}
+.dir-card:hover{background:var(--card)}
+.dir-level{font-weight:700;font-size:0.8rem;margin-right:0.5rem;opacity:0.7}
+.dir-name{font-weight:600;display:block}
+.dir-desc{color:var(--text-dim);font-size:0.8rem;display:block;margin-top:0.15rem}
+.file-grid{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0}
+.file-item{display:inline-block;padding:0.35rem 0.75rem;border-radius:4px;
+  background:var(--surface);color:var(--text);text-decoration:none;font-size:0.85rem}
+.file-item:hover{background:var(--card)}
+.file-py code{color:#00AA00}.file-json code{color:#FFCC00}
+.file-html code{color:#00CCCC}.file-md code{color:#FF6600}
+.file-other code{color:var(--text-dim)}
+.counts{color:var(--text-dim);font-size:0.85rem;margin:0.5rem 0}
+.empty{color:var(--text-dim);font-style:italic;font-size:0.85rem}
+section{margin-bottom:2rem}
+section h2{font-size:1rem;margin-bottom:0.5rem;border-bottom:1px solid var(--card);
+  padding-bottom:0.25rem}
+</style>
 </head>
 <body>
 <header>
-<h1>&#11043; Perspective Heptahedron</h1>
-<p>7 Faces &middot; 1 Solid &middot; Rotate the Data</p>
+<h1><span class="level-badge">L1</span> site_overview</h1>
+<p class="level-meta">Sensing &middot; Direct Control &middot; ms-sec</p>
+<p>site_overview</p>
 </header>
-<nav class="hept-nav">
-<a href="../../docs/index.html">Overview</a>
-<a href="../alarm_summary/index.html">Alarm Summary</a>
-<a href="../area_view/index.html">Area View</a>
-<a href="../dashboard/index.html">Dashboard</a>
-<a href="../equipment_faceplate/index.html">Equipment Faceplate</a>
-<a href="../mobile/index.html">Mobile</a>
-<a href="../site_overview/index.html" class="active">Site Overview</a>
-<a href="../unit_detail/index.html">Unit Detail</a>
-</nav>
+<nav class="breadcrumb"><a href="../../../index.html">L4: Root</a> / <a href="../../index.html">L3: pages</a> / <a href="../index.html">L2: views</a> / <a href="#">L1: site_overview</a></nav>
 <main>
-<h2>Site Overview</h2>
-<div class="view-index">
-<a href="tk_101.html" class="view-link">TK-101 <code>[default]OilGas/Refinery1/North/TankFarm/TK-101</code></a>
-<a href="tk_102.html" class="view-link">TK-102 <code>[default]OilGas/Refinery1/North/TankFarm/TK-102</code></a>
-<a href="pp_101.html" class="view-link">PP-101 <code>[default]OilGas/Refinery1/North/TankFarm/PP-101</code></a>
-<a href="rx_201.html" class="view-link">RX-201 <code>[default]OilGas/Refinery1/South/Reactor/RX-201</code></a>
-<a href="ag_201.html" class="view-link">AG-201 <code>[default]OilGas/Refinery1/South/Reactor/AG-201</code></a>
-<a href="vlv_201.html" class="view-link">VLV-201 <code>[default]OilGas/Refinery1/South/Reactor/VLV-201</code></a>
+<p class="counts">0 directories &middot; 6 files &middot; depth 3</p>
+<section>
+<h2>Directories</h2>
+<div class="dir-grid">
+<p class="empty">No subdirectories</p>
 </div>
+</section>
+<section>
+<h2>Files</h2>
+<div class="file-grid">
+<a href="ag_201.html" class="file-item file-html"><code>ag_201.html</code></a>
+<a href="pp_101.html" class="file-item file-html"><code>pp_101.html</code></a>
+<a href="rx_201.html" class="file-item file-html"><code>rx_201.html</code></a>
+<a href="tk_101.html" class="file-item file-html"><code>tk_101.html</code></a>
+<a href="tk_102.html" class="file-item file-html"><code>tk_102.html</code></a>
+<a href="vlv_201.html" class="file-item file-html"><code>vlv_201.html</code></a>
+</div>
+</section>
 </main>
-<footer>
-<p>Konomi Standard &middot; ISA-95/88/101/18.2 &middot; Jython 2.7</p>
-</footer>
+<footer><p>Konomi Standard &middot; ISA-95 Hierarchy &middot; Perspective Heptahedron</p></footer>
 </body>
 </html>

@@ -3,54 +3,67 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Perspective Views - Heptahedron</title>
+<title>L2: views - Perspective Heptahedron</title>
 <link rel="stylesheet" href="../../docs/style.css">
 <style>
-.view-index { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1rem; margin:1rem 0; }
-.view-link { display:block; background:var(--surface); padding:1rem; border-radius:8px;
-  color:var(--text); text-decoration:none; border-left:4px solid var(--transition); }
-.view-link:hover { background:var(--card); }
-.view-link code { color:var(--warning); font-size:0.85rem; display:block; margin-top:0.25rem; }
-.vt-card { background:var(--surface); padding:1rem; border-radius:8px; border-left:4px solid var(--face5); }
-.vt-card h3 { font-size:1rem; margin-bottom:0.5rem; }
-.vt-card .faces { color:var(--text-dim); font-size:0.85rem; }
+.level-badge{display:inline-block;padding:0.25rem 0.75rem;border-radius:4px;
+  font-weight:700;font-size:1.1rem;color:#fff;background:#FFCC00}
+.level-meta{color:var(--text-dim);font-size:0.85rem;margin-top:0.25rem}
+.breadcrumb{padding:0.5rem 2rem;background:var(--surface);font-size:0.85rem;
+  border-bottom:1px solid var(--card)}
+.breadcrumb a{color:var(--transition);text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.dir-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:0.75rem;margin:1rem 0}
+.dir-card{display:block;background:var(--surface);padding:0.75rem 1rem;
+  border-radius:8px;border-left:4px solid var(--normal);color:var(--text);
+  text-decoration:none}
+.dir-card:hover{background:var(--card)}
+.dir-level{font-weight:700;font-size:0.8rem;margin-right:0.5rem;opacity:0.7}
+.dir-name{font-weight:600;display:block}
+.dir-desc{color:var(--text-dim);font-size:0.8rem;display:block;margin-top:0.15rem}
+.file-grid{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0}
+.file-item{display:inline-block;padding:0.35rem 0.75rem;border-radius:4px;
+  background:var(--surface);color:var(--text);text-decoration:none;font-size:0.85rem}
+.file-item:hover{background:var(--card)}
+.file-py code{color:#00AA00}.file-json code{color:#FFCC00}
+.file-html code{color:#00CCCC}.file-md code{color:#FF6600}
+.file-other code{color:var(--text-dim)}
+.counts{color:var(--text-dim);font-size:0.85rem;margin:0.5rem 0}
+.empty{color:var(--text-dim);font-style:italic;font-size:0.85rem}
+section{margin-bottom:2rem}
+section h2{font-size:1rem;margin-bottom:0.5rem;border-bottom:1px solid var(--card);
+  padding-bottom:0.25rem}
 </style>
 </head>
 <body>
 <header>
-<h1>&#11043; Perspective Views</h1>
-<p>Each view type is a rotation of the heptahedron</p>
+<h1><span class="level-badge">L2</span> views</h1>
+<p class="level-meta">Control &middot; Supervision &middot; sec-hours</p>
+<p>View type index + per-equipment pages</p>
 </header>
-<nav class="hept-nav">
-<a href="../../docs/index.html">Overview</a>
-<a href="site_overview/index.html">Site Overview</a>
-<a href="area_view/index.html">Area View</a>
-<a href="unit_detail/index.html">Unit Detail</a>
-<a href="equipment_faceplate/index.html">Equipment Faceplate</a>
-<a href="alarm_summary/index.html">Alarm Summary</a>
-<a href="dashboard/index.html">Dashboard</a>
-<a href="mobile/index.html">Mobile</a>
-</nav>
+<nav class="breadcrumb"><a href="../../index.html">L4: Root</a> / <a href="../index.html">L3: pages</a> / <a href="#">L2: views</a></nav>
 <main>
-<h2>View Types (Rotation Angles)</h2>
-<div class="view-index">
-<div class="vt-card"><h3>Site Overview</h3><div class="faces">Faces: 1-Display, 4-Container, 5-Navigation, 6-Embedding</div></div>
-<div class="vt-card"><h3>Area View</h3><div class="faces">Faces: 1-Display, 3-Chart, 4-Container, 5-Nav, 6-Embed, 7-Symbol</div></div>
-<div class="vt-card"><h3>Unit Detail</h3><div class="faces">Faces: 1-Display, 2-Input, 3-Chart, 6-Embedding</div></div>
-<div class="vt-card"><h3>Equipment Faceplate</h3><div class="faces">Faces: 1-Display, 2-Input, 7-Symbol</div></div>
-<div class="vt-card"><h3>Alarm Summary</h3><div class="faces">Faces: 1-Display, 3-Chart, 4-Container</div></div>
-<div class="vt-card"><h3>Dashboard</h3><div class="faces">Faces: 1-Display, 3-Chart, 4-Container, 6-Embedding</div></div>
-<div class="vt-card"><h3>Mobile</h3><div class="faces">Faces: 1-Display, 2-Input, 4-Container, 5-Navigation</div></div>
+<p class="counts">7 directories &middot; 0 files &middot; depth 2</p>
+<section>
+<h2>Directories</h2>
+<div class="dir-grid">
+<a href="alarm_summary/index.html" class="dir-card" style="border-left-color:#00CCCC"><span class="dir-level">L1</span><span class="dir-name">alarm_summary/</span><span class="dir-desc">alarm_summary</span></a>
+<a href="area_view/index.html" class="dir-card" style="border-left-color:#00CCCC"><span class="dir-level">L1</span><span class="dir-name">area_view/</span><span class="dir-desc">area_view</span></a>
+<a href="dashboard/index.html" class="dir-card" style="border-left-color:#00CCCC"><span class="dir-level">L1</span><span class="dir-name">dashboard/</span><span class="dir-desc">dashboard</span></a>
+<a href="equipment_faceplate/index.html" class="dir-card" style="border-left-color:#00CCCC"><span class="dir-level">L1</span><span class="dir-name">equipment_faceplate/</span><span class="dir-desc">equipment_faceplate</span></a>
+<a href="mobile/index.html" class="dir-card" style="border-left-color:#00CCCC"><span class="dir-level">L1</span><span class="dir-name">mobile/</span><span class="dir-desc">mobile</span></a>
+<a href="site_overview/index.html" class="dir-card" style="border-left-color:#00CCCC"><span class="dir-level">L1</span><span class="dir-name">site_overview/</span><span class="dir-desc">site_overview</span></a>
+<a href="unit_detail/index.html" class="dir-card" style="border-left-color:#00CCCC"><span class="dir-level">L1</span><span class="dir-name">unit_detail/</span><span class="dir-desc">unit_detail</span></a>
 </div>
-<h2>API Endpoints</h2>
-<p>Fetch component data, tag lists, and templates from the JSON API:</p>
-<pre><code>GET /api/tags.json          # all equipment tag paths
-GET /api/components.json    # flat component list
-GET /api/templates.json     # UDT face templates
-GET /api/view_types.json    # rotation angle definitions
-GET /api/palette.json       # ISA-101 colors + alarm priorities
-GET /api/equipment/tk-101.json  # single equipment heptahedron</code></pre>
+</section>
+<section>
+<h2>Files</h2>
+<div class="file-grid">
+<p class="empty">No files</p>
+</div>
+</section>
 </main>
-<footer><p>Konomi Standard | Perspective Heptahedron</p></footer>
+<footer><p>Konomi Standard &middot; ISA-95 Hierarchy &middot; Perspective Heptahedron</p></footer>
 </body>
 </html>
