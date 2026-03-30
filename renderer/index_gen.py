@@ -40,6 +40,8 @@ DIR_DESC = {
     "pages":           "Full page renders with nav",
     "pages/views":     "View type index + per-equipment pages",
     "tests":           "Validation test suite",
+    "kernel":          "ASS-OS Irrational Kernel (PRASM)",
+    "kernel/programs": "PRASM assembly programs",
     "build_prompts":   "Numbered build prompts (<250 tok each)",
 }
 

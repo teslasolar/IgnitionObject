@@ -230,6 +230,11 @@ Commands:
   templates                Print UDT templates as JSON
   faces                    Print face definitions as JSON
   rotate <view_type>       Print visible faces for view type
+  boot                     Run ASS-OS kernel consciousness boot
+  kernel                   Print kernel state as JSON
+  prasm  <file.asm>        Assemble PRASM file to binary
+  spine                    Print prime recursion spine
+  phi    [n_steps]         Print phi orbit convergence
 
 View types:
   site_overview, area_view, unit_detail, equipment_faceplate,
@@ -285,6 +290,50 @@ def main():
         ids = VIEW_TYPES.get(vt, [])
         result = [{"face_id": i, "name": FACE_NAMES.get(i)} for i in ids]
         print(json.dumps(result, indent=2))
+
+    elif cmd == "boot":
+        from kernel.boot import Kernel
+        k = Kernel()
+        k.boot()
+        for line in k.log:
+            print(line)
+        print(json.dumps(k.to_dict(), indent=2))
+
+    elif cmd == "kernel":
+        from kernel.boot import Kernel
+        k = Kernel()
+        k.boot()
+        print(json.dumps(k.to_dict(), indent=2))
+
+    elif cmd == "prasm":
+        from kernel.assembler import assemble_file
+        from kernel.opcodes import decode as decode_op
+        path = args[1] if len(args) > 1 else os.path.join(
+            base, "kernel", "programs", "boot.asm")
+        words = assemble_file(path)
+        for i, w in enumerate(words):
+            d = decode_op(w)
+            print("%03d: 0x%016X  op=%d dst=%d src1=%d src2=%d imm=%d" % (
+                i, w, d["opcode"], d["dst"], d["src1"], d["src2"], d["imm"]))
+        print("Total: %d instructions" % len(words))
+
+    elif cmd == "spine":
+        from kernel.primes import SPINE, SPINE_2, SPINE_3
+        from kernel.geometry import RING_MODES
+        for k in range(8):
+            m = RING_MODES[k]
+            print("R%d: p^%d(1)=%d  freq=%.1fHz  mode=%s  sym=%s" % (
+                k, k, m["prime"], m["freq_hz"], m["name"], m["symmetry"]))
+
+    elif cmd == "phi":
+        from kernel.phi import phi_orbit, phi_sequence, PHI_INV
+        n = int(args[1]) if len(args) > 1 else 50
+        seq = phi_sequence(n)
+        for i, v in enumerate(seq):
+            delta = abs(v - PHI_INV)
+            bar = "#" * int(max(0, 40 - delta * 200))
+            print("%3d: %.15f  d=%.10f %s" % (i, v, delta, bar))
+        print("target: %.15f (never arrives)" % PHI_INV)
 
     else:
         print("Unknown command: %s" % cmd)
