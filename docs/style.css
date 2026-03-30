@@ -1,0 +1,136 @@
+/* ISA-101 High Performance Display Theme */
+/* Konomi Standard Color Palette */
+
+:root {
+  --bg: #1a1a2e;
+  --surface: #16213e;
+  --card: #0f3460;
+  --text: #e0e0e0;
+  --text-dim: #808080;
+  --normal: #808080;
+  --running: #00AA00;
+  --stopped: #404040;
+  --warning: #FFCC00;
+  --alarm: #CC0000;
+  --fault: #CC0000;
+  --maint: #0066CC;
+  --manual: #FF6600;
+  --transition: #00CCCC;
+  --face1: #00AA00;
+  --face2: #FF6600;
+  --face3: #FFCC00;
+  --face4: #808080;
+  --face5: #0066CC;
+  --face6: #00CCCC;
+  --face7: #CC0000;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+header {
+  background: var(--surface);
+  padding: 1.5rem 2rem;
+  border-bottom: 2px solid var(--card);
+}
+header h1 { font-size: 1.5rem; }
+header p { color: var(--text-dim); font-size: 0.9rem; }
+
+.hept-nav {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.75rem 2rem;
+  background: var(--surface);
+  flex-wrap: wrap;
+}
+.hept-nav a {
+  color: var(--transition);
+  text-decoration: none;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--card);
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+.hept-nav a:hover { background: var(--card); }
+
+main { padding: 2rem; }
+
+.face-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.face-card {
+  background: var(--surface);
+  border-radius: 8px;
+  padding: 1rem;
+  border-left: 4px solid var(--normal);
+}
+.face-card h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+.face-desc { color: var(--text-dim); font-size: 0.85rem; margin-bottom: 0.75rem; }
+
+.component {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+  padding: 0.25rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  font-size: 0.85rem;
+}
+.component code {
+  color: var(--transition);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.comp-name { font-weight: 600; white-space: nowrap; }
+.comp-desc { color: var(--text-dim); }
+
+.equip-card {
+  background: var(--card);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.equip-card h2 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+.equip-card code { color: var(--warning); font-size: 0.85rem; }
+
+.perspective-view { margin-bottom: 1rem; }
+.view-header { margin-bottom: 0.75rem; }
+.view-header h2 { font-size: 1rem; }
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--text-dim);
+  font-size: 0.8rem;
+  border-top: 1px solid var(--card);
+}
+
+.equip-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+.equip-table th, .equip-table td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--card);
+  font-size: 0.85rem;
+}
+.equip-table th {
+  background: var(--card);
+  text-align: left;
+}
+.equip-table code { color: var(--transition); }
+
+@media (max-width: 768px) {
+  .face-grid { grid-template-columns: 1fr; }
+  main { padding: 1rem; }
+}
